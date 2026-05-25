@@ -1,0 +1,12 @@
+﻿string userName = "Alice";
+int age = 20;
+double height = 1.75;
+char grade = 'A';
+bool isActive = true;
+long userId = 1234567890L;
+Console.WriteLine(userName);
+Console.WriteLine(age);
+Console.WriteLine(height);
+Console.WriteLine(grade);
+Console.WriteLine(isActive);
+Console.WriteLine(userId);
